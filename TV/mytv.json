@@ -271,7 +271,7 @@
             "ext": ""
         },
         {
-            "key": "✨51短剧✨",
+            "key": "51短剧",
             "name": "51短剧｜1",
             "type": 3,
             "playerType": 2,
@@ -1322,12 +1322,12 @@
     ],
     "lives": [
         {
-            "name": "playlist_1",
+            "name": "默认直播",
             "type": 0,
             "url": "./playlist"
         },
         {
-            "name": "库",
+            "name": "姐姐库",
             "type": 0,
             "url": "./1/女优库全集.m3u"
         },
